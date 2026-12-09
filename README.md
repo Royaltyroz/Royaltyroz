@@ -17,4 +17,5 @@ BSc Information Technology student in South Africa, building projects in Python,
 
 ## Contact
 rosiebaloyi7@gmail.com
+https://www.linkedin.com/in/rose-baloyi
 
