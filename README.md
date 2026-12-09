@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Rose!
 
-<!--
-**Royaltyroz/Royaltyroz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BSc Information Technology student in South Africa, building projects in Python, SQL, C++ and TypeScript.
 
-Here are some ideas to get you started:
+## Python
+- [python-tic-tac-toe](https://github.com/Royaltyroz/python-tic-tac-toe): Two-player Tic-Tac-Toe game
+- [library-management-system-sqlite](https://github.com/Royaltyroz/library-management-system-sqlite): Library system using an SQLite database
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## C++
+- [banking-system-cpp](https://github.com/Royaltyroz/banking-system-cpp): Console banking system with deposits and withdrawals
+
+## TypeScript
+- [workmateassistant-ai](https://github.com/Royaltyroz/workmateassistant-ai): AI-powered work assistant web app
+
+## SQL
+- [library-management-system-sqlite](https://github.com/Royaltyroz/library-management-system-sqlite)
+
+## Contact
+rosiebaloyi7@gmail.com
+
